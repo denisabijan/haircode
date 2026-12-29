@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+public/ocr/
+*.pem
+*service-account*.json
+
+*-debug.log
+.firebase/
